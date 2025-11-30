@@ -1,0 +1,73 @@
+.popup{
+  width: 70%;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  height: 300px;
+  padding: 3%;
+  position: relative;
+}
+.crossicon{
+margin-left: 95%;
+}
+.card{
+  width: 35%;
+  position: relative; 
+  left: 35%;
+  top: 200px;
+ }
+
+.paragraph{
+  position: relative;
+  bottom: 10px;
+  left: 4.5%;
+}
+.heading{
+  margin-top: 10px;
+   margin-left: 5%;
+}
+input{
+  height: 35px;
+  width: 85%;
+  margin-left: 5%;
+  position: relative;
+  bottom: 10px;
+  font: 1em sans-serif; 
+  border: 1px solid black;
+}
+.error{
+  position: relative;
+  bottom: 6%;
+  left: 5%;
+}
+button{
+  padding: 12px 28px;
+  background: linear-gradient(45deg, #4a90e2, #007aff);
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 122, 255, 0.4);
+  position: relative;
+  left: 60%;
+  bottom: 5%;
+}
+button:hover{
+background-color: darkblue;
+color: white;
+cursor: pointer;
+}
+:placeholder-shown{
+  font: 1em sans-serif;
+}
+.crossicon{
+  cursor: pointer;
+}
+@media (max-width:800px) {
+  .card{
+   left: 0px;
+  }
+  .popup{
+    width:250%;
+  }
+}
